@@ -1,0 +1,30 @@
+/* Dash loads every file in dashboard/assets automatically. */
+body { margin: 0; background: #f6f6f4; color: #191919;
+       font-family: Inter, "Segoe UI", Helvetica, Arial, sans-serif; }
+.page { max-width: 1280px; margin: 0 auto; padding: 24px 24px 40px; }
+header h1 { font-size: 24px; margin: 0 0 6px; font-weight: 650; letter-spacing: -0.01em; }
+header p { margin: 0 0 18px; color: #666; max-width: 860px; line-height: 1.45; }
+label { font-size: 12px; font-weight: 600; color: #666; text-transform: uppercase;
+        letter-spacing: .04em; display: block; margin-bottom: 6px; }
+.filters { display: flex; gap: 24px; background: #fff; padding: 16px 18px 6px;
+           border-radius: 10px; border: 1px solid #e6e6e6; margin-bottom: 14px; flex-wrap: wrap; }
+.f-wide { flex: 2 1 420px; } .f-mid { flex: 1 1 240px; }
+.filters .dash-checklist label, .filters input + span { text-transform: none; }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 14px; }
+.kpi { background: #fff; border: 1px solid #e6e6e6; border-radius: 10px; padding: 14px 16px; }
+.kpi-label { font-size: 12px; color: #666; text-transform: uppercase; letter-spacing: .04em; }
+.kpi-value { font-size: 26px; font-weight: 650; margin-top: 4px; font-variant-numeric: tabular-nums; }
+.kpi:last-child .kpi-value { font-size: 17px; margin-top: 10px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+.panel { background: #fff; border: 1px solid #e6e6e6; border-radius: 10px; padding: 8px 12px; }
+.panel h3 { font-size: 15px; margin: 12px 4px 8px; }
+.inline { display: flex; align-items: center; gap: 12px; padding: 8px 4px 0; }
+.inline label { margin: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #eee; vertical-align: top; }
+table.detail th { width: 34%; color: #666; font-weight: 600; }
+table.hist th { color: #666; font-weight: 600; }
+td { font-variant-numeric: tabular-nums; }
+.note { color: #666; font-size: 13px; margin: 0 4px 8px; }
+footer { color: #666; font-size: 12px; line-height: 1.5; margin-top: 8px; }
+@media (max-width: 900px) { .grid, .kpis { grid-template-columns: 1fr; } }

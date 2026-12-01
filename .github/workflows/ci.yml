@@ -1,0 +1,31 @@
+# Continuous integration (extension): on every push, run the unit tests and a
+# small end-to-end pipeline run on the offline fixtures (twice, to check that
+# the re-run is idempotent).
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Unit tests
+        run: pytest -q
+      - name: End-to-end run on fixtures (twice)
+        run: |
+          python run_pipeline.py --fixtures --data-dir ci_data
+          python run_pipeline.py --fixtures --data-dir ci_data
+      - name: Dashboard imports and builds its layout
+        run: |
+          WAREHOUSE_PATH=ci_data/warehouse.db python -c "import runpy; runpy.run_path('dashboard/app.py', run_name='ci')"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pipeline-logs
+          path: logs/

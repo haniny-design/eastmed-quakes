@@ -1,0 +1,4 @@
+3001	Nicosia	Nicosia		35.1753	33.3642	P	PPLC	CY		04				200452		0	Europe/Istanbul	2024-01-01
+3002	Limassol	Limassol		34.6841	33.0379	P	PPLA	CY		05				154000		0	Europe/Istanbul	2024-01-01
+3003	Larnaca	Larnaca		34.9229	33.6233	P	PPLA	CY		03				72000		0	Europe/Istanbul	2024-01-01
+3004	Paphos	Paphos		34.772	32.4297	P	PPLA	CY		06				35961		0	Europe/Istanbul	2024-01-01

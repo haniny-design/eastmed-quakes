@@ -1,0 +1,10 @@
+# Invented fixture imitating the structure of Wikipedia's robots.txt
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: *
+Allow: /w/api.php?action=mobileview&
+Disallow: /w/
+Disallow: /api/
+Disallow: /trap/
+Disallow: /wiki/Special:

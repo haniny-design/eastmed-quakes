@@ -1,0 +1,2527 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "fx00000",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 0",
+    "time": 1664144460000,
+    "updated": 1666736460000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00000"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.486,
+     38.806,
+     31.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00001",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 1",
+    "time": 1634801340000,
+    "updated": 1637393340000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "ml",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00001"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.044,
+     39.335,
+     11.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00002",
+   "properties": {
+    "mag": 4.0,
+    "place": "fixture place 2",
+    "time": 1654120740000,
+    "updated": 1656712740000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 240,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00002"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.07,
+     38.439,
+     27.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00003",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 3",
+    "time": 1683180600000,
+    "updated": 1685772600000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00003"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.6,
+     41.126,
+     35.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00004",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 4",
+    "time": 1618596180000,
+    "updated": 1621188180000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00004"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.117,
+     39.489,
+     15.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00005",
+   "properties": {
+    "mag": 4.8,
+    "place": "fixture place 5",
+    "time": 1690308000000,
+    "updated": 1692900000000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 288,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00005"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.013,
+     39.717,
+     3.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00006",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 6",
+    "time": 1662481320000,
+    "updated": 1665073320000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00006"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.603,
+     37.204,
+     27.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00007",
+   "properties": {
+    "mag": 4.8,
+    "place": "fixture place 7",
+    "time": 1694865060000,
+    "updated": 1697457060000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 288,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00007"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.715,
+     40.918,
+     7.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00008",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 8",
+    "time": 1702975140000,
+    "updated": 1705567140000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00008"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.523,
+     39.503,
+     28.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00009",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 9",
+    "time": 1669278720000,
+    "updated": 1671870720000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "ml",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00009"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.985,
+     36.446,
+     9.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00010",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 10",
+    "time": 1647022980000,
+    "updated": 1649614980000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00010"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.137,
+     38.195,
+     16.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00011",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 11",
+    "time": 1677130440000,
+    "updated": 1679722440000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00011"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.68,
+     39.265,
+     39.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00012",
+   "properties": {
+    "mag": 4.3,
+    "place": "fixture place 12",
+    "time": 1688200200000,
+    "updated": 1690792200000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 258,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00012"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.223,
+     33.637,
+     27.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00013",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 13",
+    "time": 1636866360000,
+    "updated": 1639458360000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00013"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.023,
+     41.099,
+     24.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00014",
+   "properties": {
+    "mag": 5.6,
+    "place": "fixture place 14",
+    "time": 1660989420000,
+    "updated": 1663581420000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 336,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00014"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.006,
+     38.998,
+     9.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00015",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 15",
+    "time": 1645569180000,
+    "updated": 1648161180000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00015"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.539,
+     39.406,
+     14.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00016",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 16",
+    "time": 1636779540000,
+    "updated": 1639371540000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00016"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.968,
+     38.219,
+     11.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00017",
+   "properties": {
+    "mag": 5.6,
+    "place": "fixture place 17",
+    "time": 1691973600000,
+    "updated": 1694565600000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 336,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00017"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.805,
+     37.103,
+     10.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00018",
+   "properties": {
+    "mag": 5.6,
+    "place": "fixture place 18",
+    "time": 1622601120000,
+    "updated": 1625193120000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 336,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00018"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.959,
+     40.458,
+     23.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00019",
+   "properties": {
+    "mag": 4.3,
+    "place": "fixture place 19",
+    "time": 1614468360000,
+    "updated": 1617060360000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 258,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.456,
+     33.652,
+     28.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00020",
+   "properties": {
+    "mag": 4.8,
+    "place": "fixture place 20",
+    "time": 1677803700000,
+    "updated": 1680395700000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 288,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00020"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.596,
+     40.66,
+     25.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00021",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 21",
+    "time": 1672801440000,
+    "updated": 1675393440000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00021"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.152,
+     39.654,
+     7.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00022",
+   "properties": {
+    "mag": 4.8,
+    "place": "fixture place 22",
+    "time": 1696990020000,
+    "updated": 1699582020000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 288,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00022"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.982,
+     35.0,
+     12.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00023",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 23",
+    "time": 1655329320000,
+    "updated": 1657921320000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00023"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.734,
+     33.586,
+     4.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00024",
+   "properties": {
+    "mag": 4.0,
+    "place": "fixture place 24",
+    "time": 1663489320000,
+    "updated": 1666081320000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 240,
+    "net": "us",
+    "magType": "ml",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00024"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.209,
+     39.29,
+     26.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00025",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 25",
+    "time": 1645183980000,
+    "updated": 1647775980000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.791,
+     34.542,
+     13.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00026",
+   "properties": {
+    "mag": 4.8,
+    "place": "fixture place 26",
+    "time": 1629177060000,
+    "updated": 1631769060000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 288,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.043,
+     39.028,
+     29.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00027",
+   "properties": {
+    "mag": 4.8,
+    "place": "fixture place 27",
+    "time": 1653289620000,
+    "updated": 1655881620000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 288,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00027"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.381,
+     34.38,
+     3.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00028",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 28",
+    "time": 1650731100000,
+    "updated": 1653323100000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00028"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.14,
+     40.745,
+     6.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00029",
+   "properties": {
+    "mag": 5.1,
+    "place": "fixture place 29",
+    "time": 1688515920000,
+    "updated": 1691107920000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 306,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00029"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.904,
+     37.58,
+     24.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00030",
+   "properties": {
+    "mag": 4.3,
+    "place": "fixture place 30",
+    "time": 1660971540000,
+    "updated": 1663563540000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 258,
+    "net": "us",
+    "magType": "ml",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00030"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.634,
+     38.733,
+     18.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00031",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 31",
+    "time": 1620854460000,
+    "updated": 1623446460000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00031"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.045,
+     39.208,
+     21.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00032",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 32",
+    "time": 1622586000000,
+    "updated": 1625178000000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00032"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.288,
+     38.606,
+     18.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00033",
+   "properties": {
+    "mag": 4.0,
+    "place": "fixture place 33",
+    "time": 1691129520000,
+    "updated": 1693721520000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 240,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00033"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.619,
+     33.787,
+     6.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00034",
+   "properties": {
+    "mag": 4.0,
+    "place": "fixture place 34",
+    "time": 1651674360000,
+    "updated": 1654266360000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 240,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00034"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.123,
+     40.802,
+     12.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00035",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 35",
+    "time": 1617027120000,
+    "updated": 1619619120000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00035"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.461,
+     34.426,
+     31.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00036",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 36",
+    "time": 1631744040000,
+    "updated": 1634336040000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00036"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.998,
+     35.017,
+     11.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00037",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 37",
+    "time": 1688565900000,
+    "updated": 1691157900000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00037"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.21,
+     38.595,
+     34.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00038",
+   "properties": {
+    "mag": 4.8,
+    "place": "fixture place 38",
+    "time": 1612884300000,
+    "updated": 1615476300000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 288,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00038"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.556,
+     39.145,
+     12.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00039",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 39",
+    "time": 1620457740000,
+    "updated": 1623049740000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00039"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.921,
+     37.208,
+     33.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00040",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 40",
+    "time": 1651310640000,
+    "updated": 1653902640000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "ml",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00040"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.786,
+     36.449,
+     31.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00041",
+   "properties": {
+    "mag": 5.1,
+    "place": "fixture place 41",
+    "time": 1631412840000,
+    "updated": 1634004840000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 306,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00041"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.559,
+     34.869,
+     4.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00042",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 42",
+    "time": 1661065020000,
+    "updated": 1663657020000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00042"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.477,
+     38.226,
+     20.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00043",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 43",
+    "time": 1643362860000,
+    "updated": 1645954860000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00043"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.257,
+     33.375,
+     7.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00044",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 44",
+    "time": 1699096560000,
+    "updated": 1701688560000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00044"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.618,
+     39.121,
+     32.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00045",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 45",
+    "time": 1682960040000,
+    "updated": 1685552040000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00045"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.167,
+     40.76,
+     27.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00046",
+   "properties": {
+    "mag": 5.1,
+    "place": "fixture place 46",
+    "time": 1675940100000,
+    "updated": 1678532100000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 306,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00046"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.444,
+     36.101,
+     22.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00047",
+   "properties": {
+    "mag": 5.1,
+    "place": "fixture place 47",
+    "time": 1629581160000,
+    "updated": 1632173160000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 306,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00047"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.492,
+     34.682,
+     31.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00048",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 48",
+    "time": 1630169700000,
+    "updated": 1632761700000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00048"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.723,
+     38.906,
+     18.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00049",
+   "properties": {
+    "mag": 4.0,
+    "place": "fixture place 49",
+    "time": 1671740040000,
+    "updated": 1674332040000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 240,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00049"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.793,
+     38.853,
+     20.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00050",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 50",
+    "time": 1618140360000,
+    "updated": 1620732360000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00050"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.281,
+     34.464,
+     12.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00051",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 51",
+    "time": 1620300720000,
+    "updated": 1622892720000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00051"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.627,
+     33.947,
+     22.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00052",
+   "properties": {
+    "mag": 4.8,
+    "place": "fixture place 52",
+    "time": 1696203360000,
+    "updated": 1698795360000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 288,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00052"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.568,
+     34.533,
+     23.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00053",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 53",
+    "time": 1644581220000,
+    "updated": 1647173220000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00053"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.553,
+     38.824,
+     26.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00054",
+   "properties": {
+    "mag": 4.8,
+    "place": "fixture place 54",
+    "time": 1662889200000,
+    "updated": 1665481200000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 288,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00054"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.035,
+     36.175,
+     18.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00055",
+   "properties": {
+    "mag": 5.1,
+    "place": "fixture place 55",
+    "time": 1698618000000,
+    "updated": 1701210000000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 306,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00055"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.867,
+     35.929,
+     31.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00056",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 56",
+    "time": 1631728260000,
+    "updated": 1634320260000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00056"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.961,
+     36.346,
+     22.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00057",
+   "properties": {
+    "mag": 4.8,
+    "place": "fixture place 57",
+    "time": 1700191680000,
+    "updated": 1702783680000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 288,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00057"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.224,
+     34.357,
+     17.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00058",
+   "properties": {
+    "mag": 4.3,
+    "place": "fixture place 58",
+    "time": 1620491100000,
+    "updated": 1623083100000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 258,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00058"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.289,
+     40.961,
+     5.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00059",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 59",
+    "time": 1657138920000,
+    "updated": 1659730920000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00059"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.433,
+     38.027,
+     10.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00060",
+   "properties": {
+    "mag": 4.8,
+    "place": "fixture place 60",
+    "time": 1616992140000,
+    "updated": 1619584140000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 288,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00060"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.781,
+     40.785,
+     12.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00061",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 61",
+    "time": 1660866420000,
+    "updated": 1663458420000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00061"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.403,
+     34.465,
+     12.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00062",
+   "properties": {
+    "mag": 5.6,
+    "place": "fixture place 62",
+    "time": 1627751580000,
+    "updated": 1630343580000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 336,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00062"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.806,
+     37.309,
+     34.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00063",
+   "properties": {
+    "mag": 4.3,
+    "place": "fixture place 63",
+    "time": 1697671620000,
+    "updated": 1700263620000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 258,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00063"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.103,
+     38.075,
+     3.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00064",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 64",
+    "time": 1692684060000,
+    "updated": 1695276060000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "ml",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00064"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.606,
+     37.509,
+     35.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00065",
+   "properties": {
+    "mag": 4.8,
+    "place": "fixture place 65",
+    "time": 1694011800000,
+    "updated": 1696603800000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 288,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00065"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.702,
+     40.99,
+     23.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00066",
+   "properties": {
+    "mag": 4.3,
+    "place": "fixture place 66",
+    "time": 1673150100000,
+    "updated": 1675742100000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 258,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00066"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.189,
+     33.938,
+     26.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00067",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 67",
+    "time": 1624235220000,
+    "updated": 1626827220000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "ml",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00067"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.384,
+     39.846,
+     8.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00068",
+   "properties": {
+    "mag": 5.6,
+    "place": "fixture place 68",
+    "time": 1681705500000,
+    "updated": 1684297500000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 336,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00068"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.445,
+     34.48,
+     35.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00069",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 69",
+    "time": 1692306900000,
+    "updated": 1694898900000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00069"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.56,
+     38.169,
+     38.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00070",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 70",
+    "time": 1641610740000,
+    "updated": 1644202740000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00070"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.556,
+     34.319,
+     2.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00071",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 71",
+    "time": 1613533380000,
+    "updated": 1616125380000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00071"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.699,
+     40.771,
+     13.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00072",
+   "properties": {
+    "mag": 4.8,
+    "place": "fixture place 72",
+    "time": 1613353440000,
+    "updated": 1615945440000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 288,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00072"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.118,
+     38.413,
+     17.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00073",
+   "properties": {
+    "mag": 4.0,
+    "place": "fixture place 73",
+    "time": 1633336020000,
+    "updated": 1635928020000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 240,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00073"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.404,
+     34.615,
+     38.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00074",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 74",
+    "time": 1621144620000,
+    "updated": 1623736620000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "ml",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00074"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.067,
+     39.12,
+     34.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00075",
+   "properties": {
+    "mag": 5.6,
+    "place": "fixture place 75",
+    "time": 1699423080000,
+    "updated": 1702015080000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 336,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00075"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.868,
+     36.392,
+     24.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00076",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 76",
+    "time": 1652801100000,
+    "updated": 1655393100000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00076"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     43.198,
+     39.604,
+     17.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00077",
+   "properties": {
+    "mag": 5.6,
+    "place": "fixture place 77",
+    "time": 1670645400000,
+    "updated": 1673237400000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 336,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00077"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.483,
+     35.062,
+     12.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00078",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 78",
+    "time": 1616662860000,
+    "updated": 1619254860000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00078"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.404,
+     33.315,
+     8.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00079",
+   "properties": {
+    "mag": 5.6,
+    "place": "fixture place 79",
+    "time": 1637722680000,
+    "updated": 1640314680000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 336,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00079"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.212,
+     36.528,
+     32.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00080",
+   "properties": {
+    "mag": 5.1,
+    "place": "fixture place 80",
+    "time": 1677516660000,
+    "updated": 1680108660000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 306,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00080"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.744,
+     34.629,
+     4.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00081",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 81",
+    "time": 1660550100000,
+    "updated": 1663142100000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00081"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.337,
+     38.208,
+     38.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00082",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 82",
+    "time": 1618717320000,
+    "updated": 1621309320000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00082"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.57,
+     34.923,
+     36.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00083",
+   "properties": {
+    "mag": 4.0,
+    "place": "fixture place 83",
+    "time": 1667972100000,
+    "updated": 1670564100000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 240,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00083"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.955,
+     34.823,
+     11.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00084",
+   "properties": {
+    "mag": 5.6,
+    "place": "fixture place 84",
+    "time": 1634598780000,
+    "updated": 1637190780000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 336,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00084"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.573,
+     34.506,
+     34.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00085",
+   "properties": {
+    "mag": 4.1,
+    "place": "fixture place 85",
+    "time": 1699599900000,
+    "updated": 1702191900000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 245,
+    "net": "us",
+    "magType": "mwr",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00085"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.267,
+     38.778,
+     28.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00086",
+   "properties": {
+    "mag": 4.5,
+    "place": "fixture place 86",
+    "time": 1686135360000,
+    "updated": 1688727360000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 270,
+    "net": "us",
+    "magType": "ml",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00086"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.899,
+     40.45,
+     36.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00087",
+   "properties": {
+    "mag": 4.0,
+    "place": "fixture place 87",
+    "time": 1618114200000,
+    "updated": 1620706200000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 240,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00087"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.667,
+     33.46,
+     25.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00088",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 88",
+    "time": 1623560880000,
+    "updated": 1626152880000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00088"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.305,
+     38.85,
+     23.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00089",
+   "properties": {
+    "mag": 6.2,
+    "place": "fixture place 89",
+    "time": 1685766240000,
+    "updated": 1688358240000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 372,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00089"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.759,
+     33.76,
+     29.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00900",
+   "properties": {
+    "mag": 7.8,
+    "place": "fixture place 900",
+    "time": 1675646254000,
+    "updated": 1678238254000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 468,
+    "net": "us",
+    "magType": "mww",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00900"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.014,
+     37.226,
+     10.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00901",
+   "properties": {
+    "mag": 5.2,
+    "place": "fixture place 901",
+    "time": 1675657054000,
+    "updated": 1678249054000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 312,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00901"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1,
+     37.3,
+     10.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00950",
+   "properties": {
+    "mag": 3.6,
+    "place": "fixture place 950",
+    "time": 1612915200000,
+    "updated": 1615507200000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 216,
+    "net": "us",
+    "magType": "ml",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00950"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.2,
+     36.5,
+     10.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00951",
+   "properties": {
+    "mag": 4.4,
+    "place": "fixture place 951",
+    "time": 1613779200000,
+    "updated": 1616371200000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 264,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00951"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.5,
+     36.5,
+     10.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00952",
+   "properties": {
+    "mag": 4.2,
+    "place": "fixture place 952",
+    "time": 1614643200000,
+    "updated": 1617235200000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 252,
+    "net": "us",
+    "magType": "mb",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00952"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.0,
+     38.0,
+     900.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00953",
+   "properties": {
+    "mag": null,
+    "place": "fixture place 953",
+    "time": 1615507200000,
+    "updated": 1618099200000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 0,
+    "net": "us",
+    "magType": null,
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00953"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.1,
+     38.1,
+     7.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "fx00954",
+   "properties": {
+    "mag": 4.6,
+    "place": "fixture place 954",
+    "time": 1616371200000,
+    "updated": 1618963200000,
+    "tsunami": 0,
+    "felt": null,
+    "sig": 276,
+    "net": "us",
+    "magType": "mlv",
+    "status": "reviewed",
+    "type": "earthquake",
+    "url": "https://example.invalid/fx00954"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.3,
+     38.3,
+     7.0
+    ]
+   }
+  }
+ ]
+}

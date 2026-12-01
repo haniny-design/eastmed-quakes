@@ -1,0 +1,11 @@
+1001	Beirut	Beirut		33.8938	35.5018	P	PPLC	LB		04				1916100		0	Europe/Istanbul	2024-01-01
+1002	Tripoli	Tripoli		34.4367	35.8497	P	PPLA	LB		09				229398		0	Europe/Istanbul	2024-01-01
+1003	Sidon	Sidon		33.5631	35.3689	P	PPLA	LB		06				163554		0	Europe/Istanbul	2024-01-01
+1004	Tyre	Tyre		33.2733	35.1939	P	PPL	LB		06				117000		0	Europe/Istanbul	2024-01-01
+1005	Zahle	Zahle		33.8497	35.9042	P	PPLA	LB		11				78145		0	Europe/Istanbul	2024-01-01
+1006	Baalbek	Baalbek		34.0058	36.2181	P	PPL	LB		11				30916		0	Europe/Istanbul	2024-01-01
+1007	Byblos	Byblos		34.1236	35.6519	P	PPL	LB		05				40000		0	Europe/Istanbul	2024-01-01
+1008	Old village	Old village		33.7	35.6	P	PPLQ	LB		05				1500		0	Europe/Istanbul	2024-01-01
+1009	Hamlet	Hamlet		33.75	35.7	P	PPL	LB		05				0		0	Europe/Istanbul	2024-01-01
+1010	Mount Lebanon	Mount Lebanon		33.83	35.58	A	ADM1	LB		05				1800000		0	Europe/Istanbul	2024-01-01
+1011	Litani	Litani		33.34	35.25	H	STM	LB		00				0		0	Europe/Istanbul	2024-01-01

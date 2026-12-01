@@ -1,0 +1,18 @@
+2001	Istanbul	Istanbul		41.0138	28.9497	P	PPLA	TR		34				14804116		0	Europe/Istanbul	2024-01-01
+2002	Ankara	Ankara		39.9199	32.8543	P	PPLC	TR		68				3517182		0	Europe/Istanbul	2024-01-01
+2003	Izmir	Izmir		38.4127	27.1384	P	PPLA	TR		35				2500603		0	Europe/Istanbul	2024-01-01
+2004	Antakya	Antakya		36.2025	36.1606	P	PPLA	TR		31				216960		0	Europe/Istanbul	2024-01-01
+2005	Kahramanmaras	Kahramanmaras		37.5858	36.9371	P	PPLA	TR		46				376045		0	Europe/Istanbul	2024-01-01
+2006	Gaziantep	Gaziantep		37.0594	37.3825	P	PPLA	TR		83				1065975		0	Europe/Istanbul	2024-01-01
+2007	Adana	Adana		36.9862	35.3253	P	PPLA	TR		81				1248988		0	Europe/Istanbul	2024-01-01
+2008	Malatya	Malatya		38.3552	38.3095	P	PPLA	TR		44				426381		0	Europe/Istanbul	2024-01-01
+2009	Elazig	Elazig		38.6743	39.2232	P	PPLA	TR		23				271492		0	Europe/Istanbul	2024-01-01
+2010	Van	Van		38.4946	43.383	P	PPLA	TR		65				371713		0	Europe/Istanbul	2024-01-01
+2011	Duzce	Duzce		40.8389	31.1639	P	PPLA	TR		93				125240		0	Europe/Istanbul	2024-01-01
+2012	Izmit	Izmit		40.7654	29.9408	P	PPLA	TR		41				196571		0	Europe/Istanbul	2024-01-01
+2013	Nurdagi	Nurdagi		37.1764	36.7372	P	PPLA2	TR		83				21000		0	Europe/Istanbul	2024-01-01
+2014	Ayvalik	Ayvalik		39.3194	26.6936	P	PPLA2	TR		10				38000		0	Europe/Istanbul	2024-01-01
+2015	Ani	Ani		40.5075	43.5728	P	PPLH	TR		36				0		0	Europe/Istanbul	2024-01-01
+2016	Small village	Small village		38.0	39.0	P	PPL	TR		44				1200		0	Europe/Istanbul	2024-01-01
+2017	Broken record	Broken record			30.0	P	PPL	TR		44				5000		0	Europe/Istanbul	2024-01-01
+2018	Taurus Mountains	Taurus Mountains		37.0	33.0	T	MTS	TR		00				0		0	Europe/Istanbul	2024-01-01
