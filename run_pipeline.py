@@ -146,6 +146,7 @@ def main(argv=None, session=None) -> int:
         events = enrich.add_nearest_place(usgs_ok, places_ok, checks)
         bridge = enrich.exposure_bridge(events, places_ok, checks)
         wiki_matched = enrich.match_wikipedia(wiki_ok, events, checks)
+        dq.run_tests(wiki_matched, dq.HIST_TESTS, "wikipedia", "wiki_row_id", results, quarantine)
         summary["joins"] = [vars(c) for c in checks]
 
         tables = {
@@ -200,7 +201,8 @@ def main(argv=None, session=None) -> int:
                          "duplicates_removed": geo_stats["duplicates_removed"],
                          "not_eligible_BR1": not_eligible, "quarantined": q_geo,
                          "loaded": len(tables["dim_place"]),
-                         "by_country": geo_stats["by_country"]},
+                         "by_country": geo_stats["by_country"],
+                         "population_known": geo_stats["with_population_by_country"]},
             "wikipedia": {**wiki_stats, "quarantined": q_wiki, "loaded": len(h),
                           "matched_to_usgs": int(h["matched_event_key"].notna().sum())},
         }
@@ -242,7 +244,8 @@ def main(argv=None, session=None) -> int:
 
     log.info("=" * 70)
     for name, s in src.items():
-        log.info("%-10s %s", name, {k: v for k, v in s.items() if k != "by_country"})
+        log.info("%-10s %s", name, {k: v for k, v in s.items()
+                                    if k not in ("by_country", "population_known")})
     log.info("Data tests: %s", summary.get("tests", {}).get("by_status"))
     for t, fp in summary.get("fingerprints", {}).items():
         log.info("  %-20s rows %7d  sha256 %s", t, fp["rows"], fp["sha256"])

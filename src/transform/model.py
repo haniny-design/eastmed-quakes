@@ -4,10 +4,9 @@ from __future__ import annotations
 import pandas as pd
 
 from src import config
-from src.transform.enrich import TOWN_MIN_POPULATION
 
 FAMILY = {"mw": "moment", "mwb": "moment", "mwc": "moment", "mwr": "moment", "mww": "moment",
-          "mi": "moment", "mwp": "moment", "mb": "body-wave", "mb_lg": "body-wave",
+          "mi": "moment", "mwp": "moment", "mb": "body-wave", "mb_lg": "body-wave", "mblg": "body-wave",
           "ms": "surface-wave", "ms_20": "surface-wave", "ml": "local", "md": "duration"}
 
 
@@ -32,7 +31,7 @@ def dim_place(places: pd.DataFrame) -> pd.DataFrame:
         "admin1_code": p["admin1_code"], "feature_code": p["feature_code"],
         "latitude": p["latitude"], "longitude": p["longitude"],
         "population": p["population"].astype("Int64"),
-        "is_town": (p["population"].fillna(0) >= TOWN_MIN_POPULATION).astype(int),
+        "is_town": p["is_town"].astype(int),
     }).sort_values("place_key").reset_index(drop=True)
 
 

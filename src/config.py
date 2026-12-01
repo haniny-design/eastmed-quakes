@@ -49,7 +49,7 @@ OVERLAP_DAYS = 7           # overlap window for the incremental pull
 GEONAMES_BASE = "https://download.geonames.org/export/dump"
 GEONAMES_COUNTRIES = ["LB", "TR", "CY"]
 GEONAMES_FEATURE_CLASS = "P"          # populated places only (Dr. Audi, point 4)
-MIN_PLACE_POPULATION = 1000           # business rule BR1
+TOWN_MIN_POPULATION = 10_000          # BR4: towns ranked by exposure
 
 # --------------------------------------------------------- Wikipedia (page)
 WIKI_PAGES = {
@@ -62,6 +62,7 @@ STUDY_AREA_MAX_KM = 100.0   # BR2: event is "in study area" if a LB/TR/CY place 
 EXPOSURE_RADIUS_KM = 50.0   # BR4: a place is exposed to every event within this radius
 MATCH_MAX_KM = 100.0        # BR5: Wikipedia <-> USGS match radius
 MATCH_MAX_DAYS = 1          # BR5: and dates within +/- this many days
+MATCH_MAX_MAG_DIFF = 1.0    # BR5: and magnitudes within this many units
 MAG_CLASSES = [             # BR3: magnitude class (USGS / Richter wording)
     (4.0, 5.0, "Light (4.0-4.9)"),
     (5.0, 6.0, "Moderate (5.0-5.9)"),
@@ -73,6 +74,8 @@ MAG_CLASSES = [             # BR3: magnitude class (USGS / Richter wording)
 KNOWN_MAG_TYPES = {
     "mb": "Body-wave magnitude",
     "mb_lg": "Lg-wave body magnitude",
+    "mblg": "Lg-wave body magnitude",
+    "m": "Magnitude, type not specified by the network",
     "ml": "Local (Richter) magnitude",
     "ms": "Surface-wave magnitude",
     "ms_20": "Surface-wave magnitude (20 s)",

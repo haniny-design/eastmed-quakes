@@ -103,6 +103,14 @@ WIKI_TESTS = [
 ]
 
 
+HIST_TESTS = [
+    DataTest("hist_match_unique", "unique", "warn",
+             "two Wikipedia events are not matched to the same USGS event",
+             lambda d: d["matched_event_id"].notna()
+             & d["matched_event_id"].duplicated(keep=False)),
+]
+
+
 def run_tests(df: pd.DataFrame, tests: list[DataTest], source: str, id_col: str,
               results: list[dict], quarantine: list[dict]) -> pd.DataFrame:
     """Apply tests in order; returns the rows that pass the quarantine tests."""

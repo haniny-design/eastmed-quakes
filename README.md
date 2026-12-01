@@ -79,11 +79,11 @@ The keys are the sources' own stable ids, so loading is an upsert. A revised USG
 
 | Rule | Definition |
 |---|---|
-| BR1 nearest place | The closest GeoNames populated place (feature class P, not historical/abandoned/destroyed, population ≥ 1,000) in LB, TR or CY, by great-circle distance |
+| BR1 nearest place | The closest GeoNames populated place (feature class P, not historical/abandoned/destroyed) in LB, TR or CY, by great-circle distance, **whether or not its population is known** (GeoNames knows it for only 1.1% of Lebanese places, against 21.8% in Turkey and 40.8% in Cyprus) |
 | BR2 study area | An event is *in the study area* if its nearest place is ≤ 100 km away (the box also covers parts of Greece, Syria, Iraq, Iran) |
 | BR3 magnitude class | Light 4.0–4.9, Moderate 5.0–5.9, Strong 6.0–6.9, Major 7.0+ |
-| BR4 exposure | A town (population ≥ 10,000) is exposed to every event whose epicentre is ≤ 50 km away |
-| BR5 Wikipedia ↔ USGS | Same UTC date ±1 day **and** epicentres ≤ 100 km apart. Among several candidates the largest USGS magnitude (the mainshock) wins. One row per Wikipedia event, checked |
+| BR4 exposure | A town (population ≥ 10,000, not a section of a city, GeoNames code PPLX) is exposed to every event whose epicentre is ≤ 50 km away |
+| BR5 Wikipedia ↔ USGS | Same UTC date ±1 day, epicentres ≤ 100 km apart **and** magnitudes within 1 unit. Among several candidates the closest magnitude wins, then the closest epicentre. One row per Wikipedia event, checked; a warn test flags two Wikipedia events matched to the same USGS event |
 
 ## Data tests (every run)
 
@@ -105,6 +105,7 @@ The keys are the sources' own stable ids, so loading is an upsert. A revised USG
 | `wiki_parseable` (date and magnitude) | parse | quarantine |
 | `wiki_magnitude_range`, `wiki_date_valid` | range | quarantine |
 | `wiki_coordinates_in_region`, `wiki_scale_known` | range / accepted | warn |
+| `hist_match_unique` | unique | warn |
 | `rel_fact_date`, `rel_fact_place`, `rel_fact_magnitude_type`, `rel_bridge_place`, `rel_hist_fact` | relationships | stop |
 | `rowcount_usgs`, `rowcount_geonames`, `rowcount_wikipedia` (entered = loaded + quarantined + documented drops) | row count | stop |
 | every join: rows before = rows after | row count | stop |
@@ -115,7 +116,7 @@ Rows that fail a quarantine test go to the `quarantine` table with the test name
 
 1. **Paging USGS.** The extraction runs one year at a time. Each window first asks `/count`, then `/query`, and checks that the number received equals the number announced. A mismatch is retried once and then stops the run. A window over the 20,000 limit is split in two.
 2. **Wikipedia tables.** Every table of the page is listed in `meta_wiki_table`, with its columns, whether it is kept and why, and which columns were mapped. Rows with no parseable date or magnitude go to the quarantine with the reason. The magnitude scale (Mw, Ms, ML, mb) is kept, ranges like 7.2–7.3 are flagged as approximate, and BC/AD years are handled.
-3. **Wikipedia ↔ USGS.** Matching rule BR5, with a row-count test on the join.
+3. **Wikipedia ↔ USGS.** Matching rule BR5, with a row-count test on the join. On the real data 24 of the 25 Wikipedia events since 2000 match. The exception is the M6.9 Imbros earthquake of 24 May 2014: its epicentre (about 25.4°E) is just outside the bounding box.
 4. **GeoNames.** Only feature class P is kept, and each file is read in chunks of 100,000 rows and filtered while reading.
 5. **Magnitude types.** `mag_type_key` is a dimension. The dashboard shows which types are used each year and labels every magnitude with its type.
 

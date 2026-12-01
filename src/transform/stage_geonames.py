@@ -71,13 +71,24 @@ def stage(raw_dir: Path) -> tuple[pd.DataFrame, dict]:
     df = df.drop_duplicates(subset=["geonameid"]).reset_index(drop=True)
     stats["duplicates_removed"] = before - len(df)
 
-    # BR1 flags (kept in staging, applied when choosing nearest places)
+    # BR1 flag: a living populated place can be an event's nearest place,
+    # whether or not GeoNames knows its population (it knows it for only ~1% of
+    # Lebanese places, against ~22% of Turkish ones; see the report).
     df["is_living_place"] = ~df["feature_code"].isin(list(NOT_LIVING))
-    df["eligible_nearest"] = (df["is_living_place"]
-                              & (df["population"].fillna(0) >= config.MIN_PLACE_POPULATION))
+    df["eligible_nearest"] = df["is_living_place"]
+    # BR4 flag: a town is a living place of TOWN_MIN_POPULATION+ inhabitants that is
+    # not a section of another place (PPLX), so a city is not counted twice.
+    df["is_town"] = (df["is_living_place"] & (df["feature_code"] != "PPLX")
+                     & (df["population"].fillna(0) >= config.TOWN_MIN_POPULATION))
     stats["rows"] = len(df)
     stats["eligible_nearest"] = int(df["eligible_nearest"].sum())
-    log.info("stg_geonames_place: %d rows read, %d populated places, %d eligible (pop >= %d)",
-             stats["rows_read"], stats["rows"], stats["eligible_nearest"],
-             config.MIN_PLACE_POPULATION)
+    stats["with_population_by_country"] = {
+        cc: {"places": int((df["country_code"] == cc).sum()),
+             "with_population": int(((df["country_code"] == cc) & df["population"].notna()).sum())}
+        for cc in config.GEONAMES_COUNTRIES}
+    log.info("stg_geonames_place: %d rows read, %d populated places, %d living, %d towns",
+             stats["rows_read"], stats["rows"], stats["eligible_nearest"], int(df["is_town"].sum()))
+    for cc, v in stats["with_population_by_country"].items():
+        log.info("  GeoNames %s: population known for %d of %d places (%.1f%%)", cc,
+                 v["with_population"], v["places"], 100 * v["with_population"] / max(v["places"], 1))
     return df, stats

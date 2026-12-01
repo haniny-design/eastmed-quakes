@@ -19,7 +19,7 @@ from src import config
 from src.transform.geo import distance_matrix_chunks
 
 log = logging.getLogger(__name__)
-TOWN_MIN_POPULATION = 10_000   # BR4: ranking uses towns of 10,000+ inhabitants
+TOWN_MIN_POPULATION = config.TOWN_MIN_POPULATION  # BR4
 
 
 @dataclass
@@ -60,14 +60,14 @@ def mag_class(m: float) -> str | None:
 def add_nearest_place(events: pd.DataFrame, places: pd.DataFrame,
                       checks: list[JoinCheck]) -> pd.DataFrame:
     """BR1: the nearest place is the closest GeoNames populated place (class P,
-    a living place, population >= MIN_PLACE_POPULATION) in LB, TR or CY.
+    not historical/abandoned/destroyed) in LB, TR or CY, population known or not.
     BR2: the event is in the study area if that place is <= STUDY_AREA_MAX_KM away."""
     elig = places[places["eligible_nearest"]].reset_index(drop=True)
     ev = events.reset_index(drop=True).copy()
     idx = np.empty(len(ev), dtype=int)
     dist = np.empty(len(ev), dtype=float)
     for s, e, d in distance_matrix_chunks(ev["latitude"], ev["longitude"],
-                                          elig["latitude"], elig["longitude"]):
+                                          elig["latitude"], elig["longitude"], chunk=100):
         idx[s:e] = d.argmin(axis=1)
         dist[s:e] = d.min(axis=1)
     near = pd.DataFrame({
@@ -84,10 +84,9 @@ def add_nearest_place(events: pd.DataFrame, places: pd.DataFrame,
 
 def exposure_bridge(events: pd.DataFrame, places: pd.DataFrame,
                     checks: list[JoinCheck]) -> pd.DataFrame:
-    """BR4: a town (population >= 10,000) is exposed to an event when the
-    epicentre is within EXPOSURE_RADIUS_KM. One row per (event, town) pair."""
-    towns = places[places["eligible_nearest"]
-                   & (places["population"].fillna(0) >= TOWN_MIN_POPULATION)].reset_index(drop=True)
+    """BR4: a town (population >= 10,000, not a city section) is exposed to an
+    event when the epicentre is within EXPOSURE_RADIUS_KM. One row per pair."""
+    towns = places[places["is_town"]].reset_index(drop=True)
     parts = []
     for s, e, d in distance_matrix_chunks(events["latitude"], events["longitude"],
                                           towns["latitude"], towns["longitude"]):
@@ -110,8 +109,11 @@ def match_wikipedia(wiki: pd.DataFrame, events: pd.DataFrame,
                     checks: list[JoinCheck]) -> pd.DataFrame:
     """BR5 (Dr. Audi, point 3): a Wikipedia event matches a USGS event when
     both are on the same UTC date (+/- MATCH_MAX_DAYS, because Wikipedia uses
-    local dates) and the epicentres are within MATCH_MAX_KM. Among several
-    candidates (aftershocks), the largest USGS magnitude wins, then the closest.
+    local dates), the epicentres are within MATCH_MAX_KM and the magnitudes
+    differ by at most MATCH_MAX_MAG_DIFF. Among several candidates (aftershocks,
+    or two large shocks on one day) the closest magnitude wins, then the closest
+    epicentre. A first version chose the largest magnitude: it matched the
+    M7.6 Elbistan shock of 6 Feb 2023 to the M7.8 mainshock 92 km away.
     Wikipedia rows without a full date or coordinates stay unmatched.
     The result has exactly one row per Wikipedia event (checked)."""
     from src.transform.geo import haversine_km
@@ -126,7 +128,8 @@ def match_wikipedia(wiki: pd.DataFrame, events: pd.DataFrame,
 
     full = w["year"].notna() & w["month"].notna() & w["day"].notna() \
         & w["latitude"].notna() & (w["year"] >= config.START_YEAR)
-    cand = w.loc[full, ["wiki_row_id", "year", "month", "day", "latitude", "longitude"]].copy()
+    cand = w.loc[full, ["wiki_row_id", "year", "month", "day", "latitude", "longitude",
+                        "magnitude"]].rename(columns={"magnitude": "wiki_magnitude"}).copy()
     cand["wdate"] = pd.to_datetime(dict(year=cand["year"].astype(int),
                                         month=cand["month"].astype(int),
                                         day=cand["day"].astype(int)), errors="coerce")
@@ -138,8 +141,9 @@ def match_wikipedia(wiki: pd.DataFrame, events: pd.DataFrame,
         pairs["match_distance_km"] = haversine_km(pairs["latitude_w"], pairs["longitude_w"],
                                                   pairs["latitude_u"], pairs["longitude_u"]).round(1)
         pairs = pairs[pairs["match_distance_km"] <= config.MATCH_MAX_KM]
-        pairs = pairs.sort_values(["wiki_row_id", "magnitude", "match_distance_km"],
-                                  ascending=[True, False, True])
+        pairs["mag_diff"] = (pairs["magnitude"] - pairs["wiki_magnitude"]).abs().round(2)
+        pairs = pairs[pairs["mag_diff"] <= config.MATCH_MAX_MAG_DIFF]
+        pairs = pairs.sort_values(["wiki_row_id", "mag_diff", "match_distance_km"])
         best = (pairs.drop_duplicates("wiki_row_id")
                 .rename(columns={"event_id": "matched_event_id", "magnitude": "usgs_magnitude",
                                  "mag_type": "usgs_mag_type"})[["wiki_row_id"] + cols])

@@ -72,15 +72,25 @@ def test_staging_keeps_latest_revision(tmp_path):
     assert df.loc[0, "mag_type"] == "unknown"          # missing type -> 'unknown'
 
 
-def test_wikipedia_match_picks_mainshock():
-    wiki = pd.DataFrame([{"wiki_row_id": "w1", "year": 2023, "month": 2, "day": 6,
-                          "latitude": 37.2, "longitude": 37.0}])
+def test_wikipedia_match_picks_closest_magnitude():
+    """Real case: on 6 Feb 2023 Wikipedia lists M7.8 and M7.6; USGS has 7.8 and 7.5.
+    A third Wikipedia row (M5.9) has no candidate within 1 magnitude unit."""
+    wiki = pd.DataFrame([
+        {"wiki_row_id": "w1", "year": 2023, "month": 2, "day": 6, "latitude": 37.2,
+         "longitude": 37.0, "magnitude": 7.8},
+        {"wiki_row_id": "w2", "year": 2023, "month": 2, "day": 6, "latitude": 38.04,
+         "longitude": 37.23, "magnitude": 7.6},
+        {"wiki_row_id": "w3", "year": 2023, "month": 2, "day": 6, "latitude": 37.3,
+         "longitude": 37.1, "magnitude": 5.9}])
     ev = pd.DataFrame([
-        {"event_id": "after", "time_utc": "2023-02-06T10:24:00Z", "latitude": 38.0,
-         "longitude": 37.2, "magnitude": 7.5, "mag_type": "mww"},
+        {"event_id": "second", "time_utc": "2023-02-06T10:24:00Z", "latitude": 38.01,
+         "longitude": 37.20, "magnitude": 7.5, "mag_type": "mww"},
         {"event_id": "main", "time_utc": "2023-02-06T01:17:00Z", "latitude": 37.2,
          "longitude": 37.0, "magnitude": 7.8, "mag_type": "mww"},
         {"event_id": "far", "time_utc": "2023-02-06T05:00:00Z", "latitude": 41.0,
          "longitude": 29.0, "magnitude": 8.0, "mag_type": "mww"}])
-    out = enrich.match_wikipedia(wiki, ev, [])
-    assert len(out) == 1 and out.loc[0, "matched_event_id"] == "main"
+    out = enrich.match_wikipedia(wiki, ev, []).set_index("wiki_row_id")
+    assert len(out) == 3
+    assert out.loc["w1", "matched_event_id"] == "main"
+    assert out.loc["w2", "matched_event_id"] == "second"
+    assert out.loc["w3", "matched_event_id"] is None or pd.isna(out.loc["w3", "matched_event_id"])
