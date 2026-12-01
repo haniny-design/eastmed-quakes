@@ -266,7 +266,7 @@ def show_event(click):
     rows = [("USGS id", r["event_key"]), ("Time (UTC)", r["time_utc"]),
             ("Magnitude", f"{r['magnitude']:.1f} {r['mag_type_key']} ({r['description']})"),
             ("Class", r["mag_class"]), ("Depth", f"{r['depth_km']:.1f} km"),
-            ("Nearest place", f"{r["place"]} ({COUNTRY_NAMES.get(r['country_code'])}), "
+            ("Nearest place", f"{r['place']} ({COUNTRY_NAMES.get(r['country_code'])}), "
                              f"{r['distance_to_place_km']:.1f} km"),
             ("USGS description", r["usgs_place_text"] or "-"),
             ("Review status", r["review_status"] or "-")]
