@@ -8,7 +8,7 @@ DSC 620 – Data Engineering, Lebanese American University. Hanin Younis (202508
 
 The answer is in a Dash dashboard. It shows a yearly count by magnitude class, a map of the events, a ranking of the towns with the most events within 50 km, and a comparison with historical earthquakes.
 
-<!-- dashboard screenshot: docs/dashboard.png (added after the first real run) -->
+![Dashboard](docs/dashboard.png)
 
 ## Sources
 

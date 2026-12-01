@@ -289,7 +289,8 @@ def show_history(_years):
                                          "USGS match"]])
     body = []
     for _, r in h.iterrows():
-        date = "-".join(str(int(x)) for x in [r["year"], r["month"], r["day"]] if pd.notna(x))
+        parts = [int(x) for x in [r["year"], r["month"], r["day"]] if pd.notna(x)]
+        date = "-".join([str(parts[0])] + [f"{x:02d}" for x in parts[1:]])
         match = (f"M{r['usgs_magnitude']:.1f} {r['usgs_mag_type']}, {r['match_distance_km']:.0f} km"
                  if pd.notna(r["matched_event_key"]) else "-")
         body.append(html.Tr([html.Td(date), html.Td(r["place_text"] or "-"),
@@ -298,7 +299,8 @@ def show_history(_years):
                              html.Td(match)]))
     note = html.P(f"{int(n['n'])} historical events parsed; {int(n['recent'] or 0)} since "
                   f"{config.START_YEAR}, of which {int(n['m'] or 0)} matched a USGS event "
-                  f"(same date ±{config.MATCH_MAX_DAYS} day, within {config.MATCH_MAX_KM:g} km).",
+                  f"(same date ±{config.MATCH_MAX_DAYS} day, within {config.MATCH_MAX_KM:g} km, "
+                  f"magnitude within {config.MATCH_MAX_MAG_DIFF:g}).",
                   className="note")
     info = "No successful run recorded."
     if len(LAST_RUN):
