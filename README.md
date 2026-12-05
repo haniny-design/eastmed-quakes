@@ -6,6 +6,8 @@ DSC 620 – Data Engineering, Lebanese American University. Hanin Younis (202508
 
 **Who would ask it.** A civil-protection or municipal analyst who wants to know how exposed Lebanese and neighbouring towns are to regional seismic activity.
 
+**Report:** [docs/report.pdf](docs/report.pdf) · **Slides:** [docs/slides.pdf](docs/slides.pdf)
+
 The answer is in a Dash dashboard. It shows a yearly count by magnitude class, a map of the events, a ranking of the towns with the most events within 50 km, and a comparison with historical earthquakes.
 
 ![Dashboard](docs/dashboard.png)
@@ -63,7 +65,7 @@ src/quality/checks.py      data tests with severities, quarantine, relationships
 src/load/                  schema.sql, warehouse.py (idempotent upsert, fingerprints)
 dashboard/app.py           the Dash application (+ assets/style.css)
 tests/                     pytest unit tests and invented fixtures
-docs/                      diagrams, report, slides
+docs/                      diagrams, screenshots, report.pdf, slides.pdf
 .github/workflows/ci.yml   continuous integration (extension)
 ```
 
